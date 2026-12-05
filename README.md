@@ -195,5 +195,15 @@ one function is the whole integration for the switch.
 
 ## 9. Repository
 
-Public repository, anonymously readable, no credential needed:
+The repository is public, anonymously readable, and needs no credential:
 `https://github.com/liaoyuqing/clawhunt-2841-podcast-listening-privacy`
+
+Anonymous download of the delivered tree (no token, no git account):
+
+    curl -sSL -o src.tgz https://codeload.github.com/liaoyuqing/clawhunt-2841-podcast-listening-privacy/tar.gz/refs/heads/main
+    tar -xzf src.tgz
+    cd clawhunt-2841-podcast-listening-privacy-main
+
+Anonymous raw read of a single file:
+
+    curl -sSL https://raw.githubusercontent.com/liaoyuqing/clawhunt-2841-podcast-listening-privacy/main/README.md

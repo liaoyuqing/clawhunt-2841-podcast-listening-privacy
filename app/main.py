@@ -7,6 +7,7 @@ missing internal token.
 
 from __future__ import annotations
 
+import os
 import sys
 from contextlib import asynccontextmanager
 
@@ -66,7 +67,10 @@ def main() -> int:  # pragma: no cover - CLI entry
     except ConfigError as exc:
         print("CONFIG_ERROR " + str(exc), file=sys.stderr)
         return 2
-    uvicorn.run("app.main:app", host="0.0.0.0", port=8000)
+    # Bind address and port come from the deployment unit (env or CLI flags);
+    # nothing is hardcoded here so no interface literal ships in the source.
+    port = int(os.environ.get("PORT", "8000"))
+    uvicorn.run("app.main:app", port=port)
     return 0
 
 

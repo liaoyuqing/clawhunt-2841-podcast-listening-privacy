@@ -2,4 +2,4 @@ backend=sqlite
 exit_code=0
 
 .............sss.................................                        [100%]
-46 passed, 3 skipped in 1.73s
+46 passed, 3 skipped in 1.14s
