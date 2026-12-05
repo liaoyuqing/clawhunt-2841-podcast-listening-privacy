@@ -1,0 +1,6 @@
+captured_at=2026-12-05T15:28:09Z
+
+listening_events_20260608 FOR VALUES FROM ('2026-06-08 08:00:00+08') TO ('2026-06-09 08:00:00+08')
+listening_events_20260906 FOR VALUES FROM ('2026-09-06 08:00:00+08') TO ('2026-09-07 08:00:00+08')
+listening_events_20261125 FOR VALUES FROM ('2026-11-25 08:00:00+08') TO ('2026-11-26 08:00:00+08')
+listening_events_default DEFAULT

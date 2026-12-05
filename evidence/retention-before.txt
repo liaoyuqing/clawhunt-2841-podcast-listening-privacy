@@ -1,0 +1,17 @@
+captured_at=2026-12-05T15:28:09Z
+today=2026-12-05
+retention_days=180
+partition_count=5
+
+PARTITION listening_events_20260607
+PARTITION listening_events_20260608
+PARTITION listening_events_20260906
+PARTITION listening_events_20261125
+PARTITION listening_events_default
+
+row_counts:
+listening_events_20260607 rows=1
+listening_events_20260608 rows=2
+listening_events_20260906 rows=1
+listening_events_20261125 rows=2
+listening_events_default rows=0

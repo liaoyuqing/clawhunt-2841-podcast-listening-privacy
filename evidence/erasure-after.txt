@@ -1,0 +1,10 @@
+captured_at=2026-12-05T15:28:09Z
+listening_progress_rows=0
+podcast_subscriptions_rows=0
+listening_events_rows_with_user_id=3
+listening_events_rows_for_erased_user=0
+listening_events_total=5
+reported_progress_deleted=1
+reported_subscriptions_deleted=1
+reported_events_anonymized=2
+reported_partitions_touched=2

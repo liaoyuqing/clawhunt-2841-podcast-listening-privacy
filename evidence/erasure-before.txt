@@ -1,0 +1,6 @@
+captured_at=2026-12-05T15:28:09Z
+listening_progress_rows=1
+podcast_subscriptions_rows=1
+listening_events_rows_with_user_id=5
+listening_events_rows_for_erased_user=2
+listening_events_total=5
