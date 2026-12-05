@@ -1,7 +1,7 @@
 """Alembic environment.
 
 The URL comes from DATABASE_URL; a missing value aborts the run instead of
-falling back to a placeholder that would target the wrong database.
+falling back to an implicit address that would target the wrong database.
 """
 
 from __future__ import annotations

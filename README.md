@@ -79,7 +79,7 @@ Startup is fail-fast. The process exits with code 2 when
 | `PODCAST_EVENT_RETENTION_DAYS` | yes | 180 (shipped value) | raw event retention |
 | `PODCAST_PROFILE_WINDOW_DAYS` | yes | 90 (shipped value) | profile export window |
 | `PODCAST_INTERNAL_TOKEN` | yes | - | value expected in `X-Internal-Token` |
-| `PODCAST_AUDIT_SALT` | no | fixed placeholder | salt for the audit digest |
+| `PODCAST_AUDIT_SALT` | no | built-in default | salt for the audit digest |
 
 "Shipped value" means the number in `.env.example`; the variable itself must
 still be present, otherwise startup fails.

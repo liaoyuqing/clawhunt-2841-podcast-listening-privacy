@@ -25,7 +25,7 @@ def _sanitize(text: str) -> str:
             continue
         if line.startswith("asyncio:"):
             continue
-        # Replace any absolute path prefix with a stable placeholder.
+        # Replace any absolute path prefix with a stable project marker.
         line = re.sub(r"[A-Za-z]:\\[^\s\']+", "<project>", line)
         line = line.replace(ROOT, "<project>")
         kept.append(line.rstrip())
